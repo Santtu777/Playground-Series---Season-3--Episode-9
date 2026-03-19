@@ -1,0 +1,6 @@
+{
+  "title": "Concrete Compressive Strength Prediction",
+  "summary": "Predicts concrete compressive strength (MPa) from mixture composition features using a two-hidden-layer neural network (TensorFlow/Keras), augmented with UCI real-world data and a Water/Cement ratio feature. Benchmarked against a Ridge regression baseline tuned via repeated k-fold cross-validation.",
+  "tags": ["python", "machine-learning", "neural-network", "tensorflow", "keras", "scikit-learn", "pandas", "numpy", "jupyter", "kaggle", "regression"],
+  "demo": null
+}

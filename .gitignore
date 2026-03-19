@@ -1,0 +1,24 @@
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Kaggle data (download from competition page)
+train.csv
+test.csv
+ConcreteStrengthData.csv
+result.csv
+
+# Trained model weights (large binaries)
+Best_Model/
+
+# OS
+.DS_Store
+Thumbs.db
